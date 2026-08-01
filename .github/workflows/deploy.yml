@@ -1,0 +1,6 @@
+name: Deploy React PWA to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
